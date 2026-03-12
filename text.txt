@@ -1,0 +1,2 @@
+This is a simple example. This example shows how word frequency works.
+Word frequency is useful in text analysis. This is only an example.

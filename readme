@@ -1,0 +1,16 @@
+# Proofpoint Challenge
+
+## Requirements
+Node.js
+
+## Run
+
+Episodes processing:
+npm run episodes
+
+Word frequency analysis:
+npm run words
+## Files
+
+processEpisodes.js → cleans the episodes data
+wordFrequency.js → word frequency analysis

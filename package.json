@@ -1,0 +1,14 @@
+{
+  "name": "proofpoint-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "processEpisodes.js",
+  "scripts": {
+    "episodes": "node processEpisodes.js",
+    "words": "node wordFrequency.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
